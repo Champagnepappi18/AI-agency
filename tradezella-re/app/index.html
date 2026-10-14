@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zella Journal (reconstruction)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <div class="brand"><span class="logo" aria-hidden="true">Z</span> Zella Journal</div>
+      <nav>
+        <div class="nav-group">Tracking</div>
+        <a href="#dashboard" data-route="dashboard">Dashboard</a>
+        <a href="#day" data-route="day">Day View</a>
+        <a href="#trades" data-route="trades">Trade View</a>
+        <a href="#notebook" data-route="notebook">Notebook</a>
+        <a href="#reports" data-route="reports">Reports</a>
+        <a href="#playbooks" data-route="playbooks">Playbooks</a>
+        <div class="nav-group">Data</div>
+        <a href="#import" data-route="import">Add Trades</a>
+      </nav>
+      <p class="sidebar-foot">Clean-room reconstruction for study. Not affiliated with TradeZella.</p>
+    </aside>
+    <main id="view" tabindex="-1"></main>
+  </div>
+  <div id="tooltip" class="tooltip" role="status" hidden></div>
+  <dialog id="modal"></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
